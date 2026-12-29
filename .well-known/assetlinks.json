@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.relax.pos",
+      "sha256_cert_fingerprints": [
+        "EB:31:9A:1E:0C:65:81:6E:13:AD:08:AD:44:E8:80:CB:FF:9D:3A:68:3F:A5:F0:40:5C:9E:0D:43:39:2C:92:02"
+      ]
+    }
+  }
+]
