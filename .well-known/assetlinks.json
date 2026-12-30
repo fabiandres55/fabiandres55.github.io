@@ -7,7 +7,10 @@
       "namespace": "android_app",
       "package_name": "com.relax.pos",
       "sha256_cert_fingerprints": [
-        "EB:31:9A:1E:0C:65:81:6E:13:AD:08:AD:44:E8:80:CB:FF:9D:3A:68:3F:A5:F0:40:5C:9E:0D:43:39:2C:92:02"
+        "EB:31:9A:1E:0C:65:81:6E:13:AD:08:AD:44:E8:80:CB:FF:9D:3A:68:3F:A5:F0:40:5C:9E:0D:43:39:2C:92:02",
+        "4E:7E:D5:28:3E:A0:29:35:94:E8:C6:D3:6B:0F:15:A1:84:CF:71:5D:5E:92:0F:D3:54:39:8A:BB:18:DB:26:F8",
+        "45:25:C8:F8:BF:71:96:9F:DB:2B:56:18:FD:4C:A4:96:EA:44:94:6F:98:D6:A4:B0:5F:DB:C5:14:08:7C:D1:20",
+        "20:37:76:51:9F:26:F9:2F:B0:EF:B6:6A:4D:FF:77:51:6B:FC:74:97:D3:5E:0D:FB:BC:5B:0B:7A:EF:D3:49:AE"
       ]
     }
   }
